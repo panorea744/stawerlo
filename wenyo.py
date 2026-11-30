@@ -22,7 +22,7 @@ OUTPUT_FOLDER = "Emu"
 
 # İKİNCİ BOTTAKİ KANAL LİSTESİ
 CHANNELS = [
-    "androstreamlivebiraz1", "androstreamlivebs1", "androstreamlivebs2", "androstreamlivebs3",
+    "batutest", "androstreamlivebs1", "androstreamlivebs2", "androstreamlivebs3",
     "androstreamlivebs4", "androstreamlivebs5", "androstreamlivebsm1", "androstreamlivebsm2",
     "androstreamlivess1", "androstreamlivess2", "androstreamlivets", "androstreamlivets1",
     "androstreamlivets2", "androstreamlivets3", "androstreamlivets4", "androstreamlivesm1",
